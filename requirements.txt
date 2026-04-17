@@ -1,0 +1,12 @@
+fastapi>=0.115.0
+uvicorn>=0.34.0
+supabase>=2.13.0
+google-genai>=1.0.0
+httpx>=0.28.0
+Pillow>=11.0.0
+numpy>=2.0.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.18
+transformers>=4.40.0
+torch>=2.0.0
